@@ -1,8 +1,8 @@
 {
   "catalog": {
-    "albums": 4388,
+    "albums": 4389,
     "artists": 3321,
-    "tracks": 8139,
+    "tracks": 8140,
     "tracks_missing_metadata": 0
   },
   "catalog_enrichment": {
@@ -37,7 +37,7 @@
       "source_events": 14842
     }
   ],
-  "source_fingerprint": "09acbabe9a874959a67bb0eb61b9dfd50342beae5d3f9f0229b3d28c09ebda62",
+  "source_fingerprint": "29c537e5d8d2873ed7e3b835939865244d889050726ef1dd57b26b737ed6df48",
   "source_ref": "origin/main",
   "sources": [
     {
@@ -87,9 +87,9 @@
   ],
   "union": {
     "earliest": "2018-01-10T19:46:56Z",
-    "event_set_hash": "a0969e48120c2a5cc18fbc37ff3a3743193deb044f94099042379e4af740609f",
-    "events": 70252,
-    "latest": "2026-12-29T05:13:14.859Z",
+    "event_set_hash": "5fe8c3a0b81a58de868ef299058ce024b3af81efffb37058fbabf79d09678cd7",
+    "events": 70258,
+    "latest": "2027-01-01T03:39:11.421Z",
     "timestamp_collision_count": 613,
     "timestamp_collision_examples": {
       "2018-01-12T18:06:06Z": [
@@ -201,6 +201,6 @@
         "7sD6GAFoQMiABHx7jnvJZ8"
       ]
     },
-    "tracks": 8139
+    "tracks": 8140
   }
 }
