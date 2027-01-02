@@ -1,14 +1,14 @@
 # Canonical Spotify Data Audit
 
 Source ref: `origin/main`
-Source fingerprint: `bdb3b9882bafc446b86696828290f9366d59dbfe798ea9efc7840edc2473354a`
+Source fingerprint: `00efb29cd8933695030cf5c8340d5de0ee8cb77f95fff54864e97ab7d59a395b`
 
 ## Union
 
-- Events: `70282`
-- Tracks: `8140`
+- Events: `70289`
+- Tracks: `8141`
 - Earliest: `2018-01-10T19:46:56Z`
-- Latest: `2027-01-02T01:56:43.238Z`
+- Latest: `2027-01-02T17:14:41.491Z`
 - Timestamp collisions: `613`
 
 ## Sources
@@ -58,9 +58,9 @@ Source fingerprint: `bdb3b9882bafc446b86696828290f9366d59dbfe798ea9efc7840edc247
 
 ## Catalog
 
-- Track records: `8140`
+- Track records: `8141`
 - Track records missing metadata: `0`
-- Album records: `4389`
+- Album records: `4390`
 - Artist records: `3321`
 - Spotify catalog enrichment: `True`
 - Spotify enrichment requested tracks: `0`
