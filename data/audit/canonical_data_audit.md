@@ -1,14 +1,14 @@
 # Canonical Spotify Data Audit
 
 Source ref: `origin/main`
-Source fingerprint: `a1a39be766476ccb6e8558ace505d127d60e300a2451b0bf4af5537416ac9e8d`
+Source fingerprint: `54fcfa49fd858c18a64c006bedd88b7fd3c35cad43a7714d61e61127a5030958`
 
 ## Union
 
-- Events: `70277`
+- Events: `70281`
 - Tracks: `8140`
 - Earliest: `2018-01-10T19:46:56Z`
-- Latest: `2027-01-01T21:59:24.622Z`
+- Latest: `2027-01-02T01:55:34.452Z`
 - Timestamp collisions: `613`
 
 ## Sources
